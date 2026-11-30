@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "5.0.0"
+  version: "5.1.0"
 
 package:
   # Upstream npm `name` is `caveman-installer`; both `caveman` slots (PyPI + npm)
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://github.com/JuliusBrussee/caveman/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 2dd94458c2a62a87a15962760c7cbb7f187b46ebab05940f9368901ec45dcbf6
+  sha256: 488f97b08a56d5ed27608da2dd6c5420a1f26ac816a2acd3b3ba76c7634e3707
 
 build:
   number: 0
